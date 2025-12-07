@@ -1,0 +1,30 @@
+# Compiled Lua sources
+luac.out
+
+# luarocks build files
+*.src.rock
+*.zip
+*.tar.gz
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Libraries
+*.lib
+
+# Code editor
+*.swp
+*.code-workspace
+
+# Miscellaneous
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+_diagnostics/
+_archived_versions/

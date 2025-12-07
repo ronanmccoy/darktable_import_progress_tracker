@@ -1,0 +1,20 @@
+--[[
+    Example luarc file for Darktable
+    
+    This file should be placed in your Darktable configuration directory:
+    - Linux/macOS: ~/.config/darktable/luarc
+    - Windows: %LOCALAPPDATA%\darktable\luarc
+    
+    Instructions:
+    1. Copy this file to the location above
+    2. Make sure import_progress_tracker.lua is in the lua/ subdirectory
+    3. Restart Darktable
+]]
+
+-- Load the Import Progress Tracker plugin
+require "lua/import_progress_tracker"
+
+-- You can add other plugins here by adding more require statements
+-- For example:
+-- require "contrib/gimp"
+-- require "examples/hello_world"
